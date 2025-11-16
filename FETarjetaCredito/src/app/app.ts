@@ -1,0 +1,16 @@
+import { Component, signal } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { TarjetaCredito } from './components/tarjeta-credito/tarjeta-credito';
+
+@Component({
+  selector: 'app-root',
+  imports: [RouterOutlet, TarjetaCredito], // va bien aqui
+  templateUrl: './app.html',
+  styleUrl: './app.css'
+
+})
+export class App {
+  protected readonly title = signal('FETarjetaCredito');
+}
+
+
